@@ -1,0 +1,50 @@
+# Node/npm
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Docker
+*.pid
+dist/
+build/
+.env
+.env.*
+.docker/
+.dockerignore
+Dockerfile*
+docker-compose*
+
+# VS Code
+.vscode/
+
+# Misc
+*.swp
+*.swo
+.idea/
+*.bak
+*.tmp
+
+# Images cache
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+
+# Ignore local files
+local.env
